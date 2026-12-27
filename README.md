@@ -18,11 +18,8 @@ If you have the BepInEx Configuration Manager installed, press **F1** on SPT 5.0
 
 ## Compatibility
 
-- On **SPT 5.0.0**, the mod optimizes the scrollable task lists outside raids and keeps the game's search and sorting. It reuses quest rows to reduce stutter when dragging the scrollbar through long lists.
-- On **SPT 4.1.6**, the game's built-in sorting is supported. Sorting was also tested with Task List Fixes 1.8.0. [Task List Fixes](https://github.com/DrakiaXYZ/SPT-TaskListFixes)
-- On **SPT 4.1.6**, if you have Hj's Task Search installed, open **F12 → TaskSearch → 1. General**, turn **Enabled** off, and reopen **Character → Tasks** for the optimization to take effect. This turns off that mod's search bar on the Tasks screen because it relies on the game's standard behavior. [Hj's Task Search](https://github.com/hjal-dev/Task-Search)
-
-I tested the 4.1.6 build in solo play with Fika 2.4.6 installed. The 5.0.0 build was tested in solo play.
+- **SPT 5.0.0** — The optimization works with the built-in task search and sorting. I tested it in solo play with Task List Fixes 1.9.0 and Fika 3.0.0 installed together. [Task List Fixes](https://github.com/DrakiaXYZ/SPT-TaskListFixes)
+- **SPT 4.1.6** — I tested sorting with Task List Fixes 1.8.0 and tested the mod in solo play with Fika 2.4.6. If you use Hj's Task Search, turn off **F12 → TaskSearch → 1. General → Enabled** and reopen **Character → Tasks**. **Enable in Trader View** can stay on. [Task List Fixes](https://github.com/DrakiaXYZ/SPT-TaskListFixes) · [Hj's Task Search](https://github.com/hjal-dev/Task-Search)
 
 ## Performance
 
