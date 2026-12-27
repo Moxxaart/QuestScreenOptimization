@@ -6,6 +6,7 @@
     <Authors>Moxxaart</Authors>
     <LangVersion>9.0</LangVersion>
     <Nullable>enable</Nullable>
+    <DefaultItemExcludes>$(DefaultItemExcludes);SPT5/**</DefaultItemExcludes>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="0Harmony" HintPath="$(SPTPath)/BepInEx/core/0Harmony.dll" Private="false" />

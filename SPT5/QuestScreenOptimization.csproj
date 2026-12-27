@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>QuestScreenOptimization</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>Moxxaart</Authors>
+    <Nullable>enable</Nullable>
+    <InteropPath>$(SPTPath)/BepInEx/interop</InteropPath>
+    <BepInExPath>$(SPTPath)/BepInEx/core</BepInExPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../RowGeometry.cs" Link="RowGeometry.cs" />
+    <Reference Include="0Harmony" HintPath="$(BepInExPath)/0Harmony.dll" Private="false" />
+    <Reference Include="BepInEx.Core" HintPath="$(BepInExPath)/BepInEx.Core.dll" Private="false" />
+    <Reference Include="BepInEx.Unity.IL2CPP" HintPath="$(BepInExPath)/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="Il2CppInterop.Common" HintPath="$(BepInExPath)/Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="Il2CppInterop.Runtime" HintPath="$(BepInExPath)/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(InteropPath)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Diz.Binding" HintPath="$(InteropPath)/Diz.Binding.dll" Private="false" />
+    <Reference Include="Il2Cppmscorlib" HintPath="$(InteropPath)/Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="Il2CppSystem.Core" HintPath="$(InteropPath)/Il2CppSystem.Core.dll" Private="false" />
+    <Reference Include="Sirenix.Serialization" HintPath="$(InteropPath)/Sirenix.Serialization.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(InteropPath)/Unity.TextMeshPro.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(InteropPath)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(InteropPath)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(InteropPath)/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="SPTushonka.Reflection" HintPath="$(SPTPath)/BepInEx/plugins/sptushonka/SPTushonka.Reflection.dll" Private="false" />
+  </ItemGroup>
+</Project>
